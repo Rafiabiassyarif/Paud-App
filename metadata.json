@@ -1,0 +1,6 @@
+{
+  "name": "PAUD.app Landing Page",
+  "description": "Modern SaaS landing page for PAUD.app - A digital integrated solution for Early Childhood Education in Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
